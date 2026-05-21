@@ -18,6 +18,7 @@ export default function Dashboard() {
 
   return (
     <div className={Style.dashboard}>
+    <div>hello</div>
       {/* Navbar */}
       <Navbar adminName="mohamed" />
       {/* Sidebar */}
